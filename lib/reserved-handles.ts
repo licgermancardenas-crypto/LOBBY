@@ -6,7 +6,7 @@
 export const RESERVED_HANDLES = new Set([
   // rutas que existen hoy
   "api", "auth", "buscar", "login", "registro", "onboarding", "panel",
-  "terminos", "privacidad",
+  "terminos", "privacidad", "demo",
   // rutas probables / nombres sensibles
   "admin", "ayuda", "blog", "contacto", "empresas", "explorar", "legal",
   "lobby", "marcas", "mensajes", "precios", "settings", "soporte", "www",
