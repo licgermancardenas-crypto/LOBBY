@@ -128,3 +128,65 @@ h1, h2, h3 {
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* ─── What's Lobby: mundo de plataformas ─────────────────────────────────── */
+.lobby-scene { container-type: inline-size; }
+
+/* Plataforma 3D: cara superior clara + canto con el color del área + sombra. */
+.lobby-platform {
+  height: max(42px, 3.6cqw);
+  border-radius: max(14px, 1.2cqw);
+  background: linear-gradient(180deg, #ffffff 0%, #f1e9ff 70%, #e6dbff 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.9),
+    0 max(10px, .9cqw) 0 color-mix(in srgb, var(--c) 28%, #b9a6ee),
+    0 max(10px, .9cqw) max(14px, 1.2cqw) color-mix(in srgb, var(--c) 35%, transparent),
+    0 max(34px, 3.2cqw) max(40px, 3.6cqw) -10px rgba(75,46,134,.35);
+}
+.lobby-platform::after { /* brillo del borde */
+  content: ""; position: absolute; inset: auto 8% 18% 8%; height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--c) 70%, white), transparent);
+  opacity: .7;
+}
+.lobby-gem {
+  width: max(46px, 4.2cqw); aspect-ratio: 1; border-radius: 32%;
+  color: #fff;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--c) 55%, white), var(--c));
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.55), inset 0 -4px 8px rgba(0,0,0,.15),
+    0 0 22px color-mix(in srgb, var(--c) 70%, transparent), 0 8px 14px -6px rgba(75,46,134,.5);
+}
+
+@keyframes lobby-bob-kf { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.lobby-bob { animation: lobby-bob-kf 6.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
+
+.lobby-cloud {
+  position: absolute; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255,255,255,.9), rgba(255,255,255,.35) 60%, rgba(255,255,255,0));
+  filter: blur(8px);
+  animation: lobby-drift var(--d, 80s) linear infinite alternate; animation-delay: var(--delay, 0s);
+}
+@keyframes lobby-drift { from { transform: translateX(-6%); } to { transform: translateX(8%); } }
+
+/* Salto de la mascota: Jobs ⇄ Companies (desplazamiento + arco + aterrizaje). */
+@keyframes lobby-hop-x-kf {
+  0%, 15% { transform: translate(0, 0); }
+  35%, 65% { transform: translate(-33.5cqw, 11.2cqw); }
+  85%, 100% { transform: translate(0, 0); }
+}
+@keyframes lobby-hop-y-kf {
+  0%, 12% { transform: translateY(0) scale(1, 1); }
+  15% { transform: translateY(0) scale(1.06, .92); }
+  25% { transform: translateY(-11cqw) scale(.97, 1.04); }
+  35% { transform: translateY(0) scale(1.07, .9); }
+  40%, 62% { transform: translateY(0) scale(1, 1); }
+  65% { transform: translateY(0) scale(1.06, .92); }
+  75% { transform: translateY(-11cqw) scale(.97, 1.04); }
+  85% { transform: translateY(0) scale(1.07, .9); }
+  90%, 100% { transform: translateY(0) scale(1, 1); }
+}
+.lobby-hop-x { animation: lobby-hop-x-kf 7s cubic-bezier(.45,0,.55,1) infinite; }
+.lobby-hop-y { animation: lobby-hop-y-kf 7s ease-in-out infinite; transform-origin: 50% 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lobby-bob, .lobby-cloud, .lobby-hop-x, .lobby-hop-y { animation: none; }
+}

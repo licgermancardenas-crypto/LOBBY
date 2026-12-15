@@ -3,7 +3,7 @@
 
 import Image from "next/image"
 import Link from "next/link"
-import { ArrowRight, Briefcase, Building2, CalendarDays, Gamepad2, Handshake, Users } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import { Wordmark, WordmarkFull } from "@/components/brand/wordmark"
 import { LEGAL } from "@/lib/legal"
 import { LobbyGlobe } from "./lobby-globe"
@@ -60,11 +60,8 @@ export function LandingHeader() {
   return (
     <header className="absolute inset-x-0 top-0 z-30">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
-        <Link href="/" aria-label="Lobby — home" className="flex items-center gap-2">
-          <Image src="/brand/app-icon-3d.webp" alt="" width={40} height={40} className="rounded-xl" priority />
-        </Link>
+        <span aria-hidden />
         <nav className="flex items-center gap-1 sm:gap-2 text-sm">
-          <Link href={ROUTES.explore} className="hidden sm:inline px-3 py-2 text-[var(--lavender)] hover:text-[var(--cream)]">Explore</Link>
           <Link href={ROUTES.login} className="px-3 py-2 text-[var(--lavender)] hover:text-[var(--cream)]">Log in</Link>
           <Link href={ROUTES.signup} className="rounded-xl bg-white/10 px-4 py-2 font-semibold text-[var(--cream)] ring-1 ring-white/15 backdrop-blur hover:bg-white/15">
             Join Lobby
@@ -118,57 +115,7 @@ export function Hero() {
   )
 }
 
-const FEATURES = [
-  { icon: Users, title: "People", text: "Discover gaming professionals from around the world. Explore their experience, skills, portfolios, games they've worked on and what they're looking for next.", color: "var(--neon-violet)" },
-  { icon: Building2, title: "Companies", text: "Explore game studios, publishers, esports organizations, brands and other companies shaping the gaming industry. Discover what they do, the games they work on and the talent they're looking for.", color: "var(--neon-blue)" },
-  { icon: Briefcase, title: "Jobs & Opportunities", text: "Find your next career opportunity. Explore full-time positions, freelance projects, internships and collaborations. Connect with companies and apply to opportunities that match your profile.", color: "var(--peach)" },
-  { icon: Gamepad2, title: "Games", text: "Discover games and the people behind them. Explore projects, find the studios developing them and connect with the talent that brings games to life.", color: "var(--neon-cyan)" },
-  { icon: CalendarDays, title: "Events", text: "Discover what's happening across the gaming industry. Find conferences, conventions, tournaments, networking events and opportunities to meet the community around the world.", color: "var(--lilac)" },
-  { icon: Handshake, title: "Connections", text: "Build your professional network. Connect with people and companies, start conversations and create meaningful relationships across the global gaming industry.", color: "var(--neon-pink)" },
-]
-
-export function WhatsLobby() {
-  return (
-    <section id="whats-lobby" className="relative scroll-mt-6 pt-8 pb-20 sm:pt-12 sm:pb-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        {/* Banner de marca (Branding/Banner 1 sin logo) con el texto en el lado despejado */}
-        <div className="relative overflow-hidden rounded-[2.5rem] shadow-[0_40px_120px_-40px_rgba(160,107,255,.7)] ring-1 ring-white/10">
-          <div className="relative aspect-[2056/765] w-full max-md:aspect-[16/10]">
-            <Image src="/brand/banner-1.webp" alt="Lobby's mascot hatching among floating pieces" fill sizes="(min-width: 1280px) 1280px, 100vw" className="object-cover object-[75%_50%]" />
-            <div aria-hidden className="absolute inset-0 hidden bg-gradient-to-r from-[var(--cream)]/70 via-[var(--cream)]/25 to-transparent md:block" />
-          </div>
-          <div className="relative bg-[var(--cream)] px-6 py-8 md:absolute md:inset-y-0 md:left-0 md:flex md:w-[52%] md:flex-col md:justify-center md:bg-transparent md:px-12 md:py-0 lg:px-16">
-            <p className="text-xs font-bold uppercase tracking-[0.3em] text-[var(--purple)]">About</p>
-            <h2 className="mt-3 text-4xl font-bold text-[var(--ink)] sm:text-5xl">What&apos;s Lobby?</h2>
-            <p className="mt-4 max-w-md text-base leading-relaxed text-[var(--purple)] sm:text-lg">
-              Lobby is the global platform connecting the gaming industry. A place where people, companies, games and opportunities come together to build connections, discover what&apos;s next and grow together.
-            </p>
-          </div>
-        </div>
-
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {FEATURES.map((f) => (
-            <li
-              key={f.title}
-              className="group relative overflow-hidden rounded-3xl border border-white/10 bg-[var(--card)]/80 p-6 transition duration-300 hover:-translate-y-1 hover:border-[color:var(--c)] hover:shadow-[0_20px_50px_-20px_var(--c)]"
-              style={{ ["--c" as string]: f.color }}
-            >
-              <div aria-hidden className="absolute -right-10 -top-10 size-32 rounded-full opacity-0 blur-2xl transition duration-500 group-hover:opacity-40" style={{ background: f.color }} />
-              <div
-                className="grid size-12 place-items-center rounded-2xl ring-1 ring-white/10"
-                style={{ background: `linear-gradient(140deg, color-mix(in srgb, ${f.color} 35%, transparent), color-mix(in srgb, ${f.color} 8%, transparent))`, color: f.color, boxShadow: `0 0 24px -6px ${f.color}` }}
-              >
-                <f.icon size={22} />
-              </div>
-              <h3 className="mt-5 text-xl font-semibold text-[var(--cream)]">{f.title}</h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-[var(--lavender)]">{f.text}</p>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )
-}
+export { WhatsLobby } from "./whats-lobby"
 
 export function FinalCta() {
   return (
