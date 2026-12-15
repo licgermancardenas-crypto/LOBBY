@@ -123,3 +123,8 @@ h1, h2, h3 {
 @media (prefers-reduced-motion: reduce) {
   .lobby-piece, .lobby-rise { animation: none; }
 }
+
+/* Anclas internas (ej. "Explore Lobby" → What's Lobby?) con scroll suave. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
