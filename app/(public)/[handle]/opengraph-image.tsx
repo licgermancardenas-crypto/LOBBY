@@ -59,7 +59,7 @@ export default async function Image({ params }: { params: Promise<{ handle: stri
         }}
       >
         {/* Wordmark */}
-        <svg viewBox={WORDMARK_VIEWBOX} width={190} height={55}>
+        <svg viewBox={WORDMARK_VIEWBOX} width={190} height={54}>
           <path fill="#fbf3e7" fillRule="evenodd" d={WORDMARK_PATH} />
         </svg>
 
