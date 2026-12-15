@@ -4,7 +4,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight, Briefcase, Building2, Gamepad2, Handshake, Users } from "lucide-react"
-import { Wordmark } from "@/components/brand/wordmark"
+import { Wordmark, WordmarkFull } from "@/components/brand/wordmark"
 import { LEGAL } from "@/lib/legal"
 import { LobbyGlobe } from "./lobby-globe"
 import { getCommunityRegions } from "@/lib/landing/community"
@@ -88,17 +88,16 @@ export function Hero() {
 
       <div className="mx-auto grid max-w-7xl items-center gap-4 px-5 sm:px-8 lg:min-h-[min(100svh,920px)] lg:grid-cols-[1fr_1.05fr] lg:gap-0">
         <div className="relative z-10 max-w-xl py-6 lg:py-0">
-          <h1 className="sr-only">Lobby — The Global Home for the Gaming Industry</h1>
-          <Wordmark title="Lobby" className="lobby-rise h-16 w-auto text-[var(--cream)] sm:h-20 lg:h-24" />
-          <p className="lobby-rise mt-7 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-bold uppercase tracking-[0.32em] sm:text-sm" style={{ ["--delay" as string]: ".08s" }}>
+          <h1>
+            <WordmarkFull className="lobby-rise h-auto w-full max-w-[300px] text-[var(--cream)] sm:max-w-[400px] lg:max-w-[480px]" />
+          </h1>
+          <p className="lobby-rise mt-8 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-bold uppercase tracking-[0.32em] sm:text-sm" style={{ ["--delay" as string]: ".08s" }}>
             <span className="text-[var(--neon-cyan)]">Play.</span>
             <span className="text-[var(--neon-violet)]">Connect.</span>
             <span className="text-[var(--neon-pink)]">Create.</span>
+            <span className="text-[var(--neon-blue)]">Work.</span>
           </p>
-          <p className="lobby-rise mt-4 font-[family-name:var(--font-heading)] text-4xl font-semibold leading-[1.05] text-[var(--cream)] sm:text-5xl lg:text-[3.4rem]" style={{ ["--delay" as string]: ".14s" }}>
-            The Global Home for the Gaming Industry.
-          </p>
-          <p className="lobby-rise mt-5 max-w-md text-base text-[var(--lavender)] sm:text-lg" style={{ ["--delay" as string]: ".2s" }}>
+          <p className="lobby-rise mt-4 max-w-md text-base text-[var(--lavender)] sm:text-lg" style={{ ["--delay" as string]: ".2s" }}>
             Discover people, opportunities, companies and games. Everything happening in the gaming industry, all in one place.
           </p>
           <div className="lobby-rise mt-8 flex flex-col gap-3 sm:flex-row" style={{ ["--delay" as string]: ".26s" }}>
@@ -107,7 +106,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[560px] lg:max-w-[720px]">
+        <div className="relative mx-auto w-full max-w-[560px] lg:max-w-[720px] lg:translate-y-10">
           <Piece className="left-[2%] top-[8%] w-10 sm:w-14" style={{ ["--r" as string]: "-14deg", ["--d" as string]: "8s" }} />
           <Piece color="cream" className="right-[6%] top-[4%] w-8 sm:w-10" style={{ ["--r" as string]: "18deg", ["--delay" as string]: "-2s" }} />
           <Piece color="pink" className="right-[1%] bottom-[16%] w-7 sm:w-9 opacity-90" style={{ ["--r" as string]: "10deg", ["--d" as string]: "9s" }} />
@@ -215,7 +214,7 @@ export function LandingFooter() {
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 py-10 sm:px-8 md:flex-row md:items-center md:justify-between">
         <div>
           <Wordmark className="h-8 w-auto text-[var(--cream)]" />
-          <p className="mt-3 text-sm font-semibold uppercase tracking-[0.28em] text-[var(--lavender)]">Play. Connect. Create.</p>
+          <p className="mt-3 text-sm font-semibold uppercase tracking-[0.28em] text-[var(--lavender)]">Play. Connect. Create. Work.</p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-[var(--lavender)]">
           {links.map((l) => <Link key={l.label} href={l.href} className="hover:text-[var(--cream)]">{l.label}</Link>)}
