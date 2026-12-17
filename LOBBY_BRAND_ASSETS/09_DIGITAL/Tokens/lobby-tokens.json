@@ -1,0 +1,175 @@
+{
+  "$description": "Lobby design tokens v2.0-draft \u2014 see lobby-tokens.css for status per token",
+  "color": {
+    "ink": {
+      "$value": "#1a1023"
+    },
+    "purple": {
+      "$value": "#4b2e86"
+    },
+    "lilac": {
+      "$value": "#8b6ef2"
+    },
+    "pink": {
+      "$value": "#f45fc0"
+    },
+    "cream": {
+      "$value": "#fbf3e7"
+    },
+    "peach": {
+      "$value": "#ffd9a8"
+    },
+    "sky": {
+      "$value": "#93a9f7"
+    },
+    "lavender": {
+      "$value": "#b9aedd"
+    },
+    "night": {
+      "$value": "#150c1f"
+    },
+    "card": {
+      "$value": "#20142e"
+    },
+    "muted": {
+      "$value": "#2a1b3d"
+    },
+    "border": {
+      "$value": "#3b2a57"
+    },
+    "cta-yellow": {
+      "$value": "#ffd45a"
+    },
+    "btn-cyan": {
+      "$value": "#48cbfd"
+    },
+    "btn-blue": {
+      "$value": "#635ff4"
+    },
+    "btn-violet": {
+      "$value": "#ac2ffb"
+    },
+    "btn-magenta": {
+      "$value": "#fd42d9"
+    },
+    "success": {
+      "$value": "#2fa86b"
+    },
+    "warning": {
+      "$value": "#f2a65a"
+    },
+    "error": {
+      "$value": "#e5484d"
+    },
+    "info": {
+      "$value": "#5b7cff"
+    },
+    "focus": {
+      "$value": "#8b6ef2"
+    },
+    "disabled": {
+      "$value": "#6e6284"
+    }
+  },
+  "gradient": {
+    "grad-dusk": {
+      "$value": "linear-gradient(180deg, #93a9f7 0%, #b9aedd 45%, #ffd9a8 100%)"
+    },
+    "grad-violet": {
+      "$value": "linear-gradient(135deg, #4b2e86 0%, #8b6ef2 100%)"
+    },
+    "grad-night": {
+      "$value": "radial-gradient(120% 80% at 70% 20%, #2a1b3d 0%, #150c1f 70%)"
+    }
+  },
+  "font": {
+    "font-display": {
+      "$value": "\"Fredoka\", \"Baloo 2\", \"Nunito\", system-ui, sans-serif"
+    },
+    "font-body": {
+      "$value": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+    }
+  },
+  "type": {
+    "text-display": {
+      "$value": "clamp(3rem, 6vw, 4.5rem)"
+    },
+    "text-h1": {
+      "$value": "clamp(2.25rem, 4vw, 3rem)"
+    },
+    "text-h2": {
+      "$value": "clamp(1.75rem, 3vw, 2.25rem)"
+    },
+    "text-h3": {
+      "$value": "1.5rem"
+    },
+    "text-h4": {
+      "$value": "1.25rem"
+    },
+    "text-body-lg": {
+      "$value": "1.125rem"
+    },
+    "text-body": {
+      "$value": "1rem"
+    },
+    "text-body-sm": {
+      "$value": ".875rem"
+    },
+    "text-caption": {
+      "$value": ".8125rem"
+    },
+    "text-label": {
+      "$value": ".75rem"
+    },
+    "tracking-label": {
+      "$value": ".3em"
+    }
+  },
+  "radius": {
+    "radius-sm": {
+      "$value": "8px"
+    },
+    "radius-md": {
+      "$value": "12px"
+    },
+    "radius-lg": {
+      "$value": "20px"
+    },
+    "radius-xl": {
+      "$value": "28px"
+    },
+    "radius-pill": {
+      "$value": "999px"
+    }
+  },
+  "shadow": {
+    "shadow-soft": {
+      "$value": "0 12px 32px -12px rgba(75, 46, 134, .35)"
+    },
+    "glow-pink": {
+      "$value": "0 0 24px rgba(244, 95, 192, .55)"
+    }
+  },
+  "space": {
+    "space-unit": {
+      "$value": "4px"
+    }
+  },
+  "motion": {
+    "ease-out": {
+      "$value": "cubic-bezier(.22, 1, .36, 1)"
+    },
+    "ease-bounce": {
+      "$value": "cubic-bezier(.34, 1.56, .64, 1)"
+    },
+    "dur-fast": {
+      "$value": "150ms"
+    },
+    "dur-base": {
+      "$value": "250ms"
+    },
+    "dur-slow": {
+      "$value": "500ms"
+    }
+  }
+}

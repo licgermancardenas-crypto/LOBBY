@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lobby — Social templates</title>
+<!-- Edit the text inside each .frame, then export: open with ?f=<id> at the frame's exact size
+     (see export.sh). Without ?f, all frames are shown for review. -->
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../09_DIGITAL/Tokens/lobby-tokens.css">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #444; font-family: var(--lobby-font-body); }
+.frame { position: relative; overflow: hidden; margin: 20px; color: var(--lobby-ink); --u: 1px; }
+body.solo .frame { margin: 0; }
+.sky { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.wm { position: absolute; }
+.eyebrow { font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: var(--lobby-purple); }
+.h { font-family: var(--lobby-font-display); font-weight: 600; line-height: 1.02; letter-spacing: -.01em; }
+.b { line-height: 1.45; color: #3d2b5c; }
+.chip { display: inline-block; background: #fff; color: var(--lobby-purple); font-weight: 600; border-radius: 999px; }
+.cta { display: inline-block; background: var(--lobby-ink); color: var(--lobby-cream); font-weight: 600; border-radius: 16px; }
+.veil { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255,243,236,.92) 0%, rgba(255,243,236,.75) 40%, rgba(255,243,236,0) 70%); }
+.veil-b { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(255,243,236,.95) 0%, rgba(255,243,236,.8) 38%, rgba(255,243,236,0) 65%); }
+.char { position: absolute; filter: drop-shadow(0 24px 30px rgba(75,46,134,.35)); }
+.dark { background: var(--lobby-night); color: var(--lobby-cream); }
+.dark .b { color: var(--lobby-lavender); } .dark .eyebrow { color: var(--lobby-pink); }
+</style>
+</head>
+<body>
+
+<!-- Instagram post · JOB OPPORTUNITY · 1080×1350 -->
+<div class="frame" id="ig-post" style="width:1080px;height:1350px">
+  <div class="sky" style="background-image:url(../../06_BACKGROUNDS/Light/lobby_bg_sky-pieces_ORIGINAL.png)"></div>
+  <div class="veil-b"></div>
+  <img class="wm" src="../../01_LOGOS/Wordmark/lobby_wordmark_ink_DERIVED.png" style="left:80px;top:80px;width:260px">
+  <img class="char" src="../../02_CHARACTER_LOBBY/Transparent_PNG/lobby_character_hero-pose_cutout_DERIVED-PENDING.png" style="right:70px;top:170px;width:440px">
+  <div style="position:absolute;left:80px;right:80px;bottom:90px">
+    <p class="eyebrow" style="font-size:24px">Job opportunity</p>
+    <p class="h" style="font-size:92px;margin-top:22px">Senior Game Producer</p>
+    <p class="b" style="font-size:34px;margin-top:22px">Pixel Forge Studios · Remote (LATAM)</p>
+    <div style="margin-top:36px;display:flex;gap:14px"><span class="chip" style="font-size:24px;padding:12px 24px">Full-time</span><span class="chip" style="font-size:24px;padding:12px 24px">Live-ops</span><span class="cta" style="font-size:26px;padding:14px 30px;margin-left:auto">Apply on Lobby</span></div>
+  </div>
+</div>
+
+<!-- Instagram story · EVENT · 1080×1920 -->
+<div class="frame" id="ig-story" style="width:1080px;height:1920px">
+  <div class="sky" style="background-image:url(../../06_BACKGROUNDS/Light/lobby_bg_sky-pieces_ORIGINAL.png)"></div>
+  <div class="veil-b"></div>
+  <img class="wm" src="../../01_LOGOS/Wordmark/lobby_wordmark_ink_DERIVED.png" style="left:50%;transform:translateX(-50%);top:150px;width:300px">
+  <img class="char" src="../../02_CHARACTER_LOBBY/Transparent_PNG/lobby_character_hero-pose_cutout_DERIVED-PENDING.png" style="left:50%;transform:translateX(-50%);top:360px;width:560px">
+  <div style="position:absolute;left:90px;right:90px;bottom:260px;text-align:center">
+    <p class="eyebrow" style="font-size:26px">Event</p>
+    <p class="h" style="font-size:104px;margin-top:24px">Meet Lobby at Game Week</p>
+    <p class="b" style="font-size:38px;margin-top:26px">São Paulo · Booth B12 · Oct 14–17</p>
+    <span class="cta" style="font-size:32px;padding:20px 40px;margin-top:44px">RSVP on Lobby</span>
+  </div>
+</div>
+
+<!-- TikTok cover · ANNOUNCEMENT · 1080×1920 -->
+<div class="frame dark" id="tiktok-cover" style="width:1080px;height:1920px">
+  <div class="sky" style="background-image:url(../../08_MARKETING/Campaigns/lobby_banner-01_jump_no-logo_ORIGINAL.png);background-position:68% center;opacity:.95"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(0deg,#150c1f 0%,rgba(21,12,31,.85) 35%,rgba(21,12,31,0) 62%)"></div>
+  <img class="wm" src="../../01_LOGOS/Wordmark/lobby_wordmark_white_DERIVED.png" style="left:80px;top:120px;width:280px">
+  <div style="position:absolute;left:80px;right:80px;bottom:300px">
+    <p class="eyebrow" style="font-size:26px">Announcement</p>
+    <p class="h" style="font-size:118px;margin-top:24px">Your games are your portfolio now.</p>
+  </div>
+</div>
+
+<!-- LinkedIn post · COMPANY SPOTLIGHT · 1200×627 -->
+<div class="frame" id="linkedin-post" style="width:1200px;height:627px">
+  <div class="sky" style="background-image:url(../../06_BACKGROUNDS/Light/lobby_bg_sky-pieces_ORIGINAL.png)"></div>
+  <div class="veil"></div>
+  <img class="char" src="../../02_CHARACTER_LOBBY/Transparent_PNG/lobby_character_hero-pose_cutout_DERIVED-PENDING.png" style="right:70px;top:50px;height:530px">
+  <img class="wm" src="../../01_LOGOS/Wordmark/lobby_wordmark_ink_DERIVED.png" style="left:64px;top:56px;width:190px">
+  <div style="position:absolute;left:64px;top:190px;width:470px">
+    <p class="eyebrow" style="font-size:16px">Company spotlight</p>
+    <p class="h" style="font-size:52px;margin-top:16px">Pixel Forge is hiring 12 roles in 4 countries.</p>
+    <p class="b" style="font-size:22px;margin-top:18px">See the team, their games and open positions on Lobby.</p>
+  </div>
+</div>
+
+<!-- LinkedIn banner · 1584×396 -->
+<div class="frame" id="linkedin-banner" style="width:1584px;height:396px">
+  <div class="sky" style="background-image:url(../../08_MARKETING/Campaigns/lobby_banner-01_jump_no-logo_ORIGINAL.png);background-position:center 40%"></div>
+  <div class="veil"></div>
+  <img class="wm" src="../../01_LOGOS/Primary/lobby_logo_primary_ink_ORIGINAL.png" style="left:110px;top:100px;width:430px">
+</div>
+
+<!-- X header · 1500×500 -->
+<div class="frame" id="x-header" style="width:1500px;height:500px">
+  <div class="sky" style="background-image:url(../../08_MARKETING/Campaigns/lobby_banner-01_jump_no-logo_ORIGINAL.png)"></div>
+  <div class="veil"></div>
+  <img class="wm" src="../../01_LOGOS/Primary/lobby_logo_primary_ink_ORIGINAL.png" style="left:110px;top:130px;width:520px">
+</div>
+
+<!-- YouTube banner · 2560×1440 (safe area 1546×423 centered) -->
+<div class="frame" id="youtube-banner" style="width:2560px;height:1440px">
+  <div class="sky" style="background-image:url(../../06_BACKGROUNDS/Light/lobby_bg_sky-pieces_ORIGINAL.png)"></div>
+  <div style="position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;justify-content:space-between">
+    <img src="../../01_LOGOS/Primary/lobby_logo_primary_ink_ORIGINAL.png" style="width:820px">
+    <img src="../../02_CHARACTER_LOBBY/Transparent_PNG/lobby_character_hero-pose_cutout_DERIVED-PENDING.png" style="height:420px;filter:drop-shadow(0 20px 26px rgba(75,46,134,.35))">
+  </div>
+</div>
+
+<!-- YouTube thumbnail · EDUCATIONAL · 1280×720 -->
+<div class="frame" id="youtube-thumb" style="width:1280px;height:720px">
+  <div class="sky" style="background-image:url(../../06_BACKGROUNDS/Light/lobby_bg_sky-pieces_ORIGINAL.png)"></div>
+  <div class="veil"></div>
+  <img class="char" src="../../02_CHARACTER_LOBBY/Transparent_PNG/lobby_character_hero-pose_cutout_DERIVED-PENDING.png" style="right:60px;top:60px;height:600px">
+  <img class="wm" src="../../01_LOGOS/Wordmark/lobby_wordmark_ink_DERIVED.png" style="left:64px;top:56px;width:180px">
+  <div style="position:absolute;left:64px;top:190px;width:720px">
+    <p class="eyebrow" style="font-size:20px">Career guide</p>
+    <p class="h" style="font-size:96px;margin-top:14px">How to land your first game job</p>
+  </div>
+</div>
+
+<!-- Twitch banner · 1200×480 -->
+<div class="frame dark" id="twitch-banner" style="width:1200px;height:480px">
+  <div class="sky" style="background-image:url(../../08_MARKETING/Campaigns/lobby_banner-01_jump_no-logo_ORIGINAL.png);background-position:right center;mask-image:linear-gradient(90deg,transparent 25%,#000 60%)"></div>
+  <img class="wm" src="../../01_LOGOS/Color_Variations/lobby_logo_primary_cream_DERIVED.png" style="left:70px;top:150px;width:440px">
+</div>
+
+<!-- Discord banner · 960×540 -->
+<div class="frame dark" id="discord-banner" style="width:960px;height:540px">
+  <div class="sky" style="background-image:url(../../08_MARKETING/Campaigns/lobby_banner-02_peek_no-logo_ORIGINAL.png);background-position:right center;mask-image:linear-gradient(90deg,transparent 20%,#000 60%)"></div>
+  <img class="wm" src="../../01_LOGOS/Wordmark/lobby_wordmark_white_DERIVED.png" style="left:60px;top:60px;width:200px">
+  <div style="position:absolute;left:60px;bottom:70px;width:470px">
+    <p class="eyebrow" style="font-size:15px">Community</p>
+    <p class="h" style="font-size:54px;margin-top:12px">Welcome to the Lobby Discord.</p>
+  </div>
+</div>
+
+<script>
+const f = new URLSearchParams(location.search).get('f');
+if (f) { document.body.classList.add('solo'); document.querySelectorAll('.frame').forEach(e => { if (e.id !== f) e.remove(); }); }
+</script>
+</body>
+</html>

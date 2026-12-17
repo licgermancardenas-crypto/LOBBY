@@ -1,0 +1,74 @@
+/* Lobby design tokens — v2.0-draft (2026-12-16)
+   status: official = Brand Manual v1 · product = in use in the app · proposed = pending approval */
+:root {
+  /* Brand — official (Brand Manual v1) */
+  --lobby-ink: #1a1023;
+  --lobby-purple: #4b2e86;      /* Overalls Purple, primary */
+  --lobby-lilac: #8b6ef2;
+  --lobby-pink: #f45fc0;        /* neon accent, sparingly */
+  --lobby-cream: #fbf3e7;
+  --lobby-peach: #ffd9a8;
+  --lobby-sky: #93a9f7;
+  --lobby-lavender: #b9aedd;    /* manual value; repo uses #b9aded — pending */
+
+  /* Product surfaces (dark UI) — in use, pending approval */
+  --lobby-night: #150c1f;
+  --lobby-card: #20142e;
+  --lobby-muted: #2a1b3d;
+  --lobby-border: #3b2a57;
+  --lobby-cta-yellow: #ffd45a;  /* not in manual — decision pending */
+
+  /* Shell-button neons — proposed (sampled from Character.png) */
+  --lobby-btn-cyan: #48cbfd;
+  --lobby-btn-blue: #635ff4;
+  --lobby-btn-violet: #ac2ffb;
+  --lobby-btn-magenta: #fd42d9;
+
+  /* Functional — proposed */
+  --lobby-success: #2fa86b;
+  --lobby-warning: #f2a65a;
+  --lobby-error: #e5484d;
+  --lobby-info: #5b7cff;
+  --lobby-focus: #8b6ef2;
+  --lobby-disabled: #6e6284;
+
+  /* Gradients — proposed (built from official colors) */
+  --lobby-grad-dusk: linear-gradient(180deg, #93a9f7 0%, #b9aedd 45%, #ffd9a8 100%);
+  --lobby-grad-violet: linear-gradient(135deg, #4b2e86 0%, #8b6ef2 100%);
+  --lobby-grad-night: radial-gradient(120% 80% at 70% 20%, #2a1b3d 0%, #150c1f 70%);
+
+  /* Type — official families (manual names Fredoka as display equivalent; Inter for body) */
+  --lobby-font-display: "Fredoka", "Baloo 2", "Nunito", system-ui, sans-serif;
+  --lobby-font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --lobby-text-display: clamp(3rem, 6vw, 4.5rem);
+  --lobby-text-h1: clamp(2.25rem, 4vw, 3rem);
+  --lobby-text-h2: clamp(1.75rem, 3vw, 2.25rem);
+  --lobby-text-h3: 1.5rem;
+  --lobby-text-h4: 1.25rem;
+  --lobby-text-body-lg: 1.125rem;
+  --lobby-text-body: 1rem;
+  --lobby-text-body-sm: .875rem;
+  --lobby-text-caption: .8125rem;
+  --lobby-text-label: .75rem;
+  --lobby-tracking-label: .3em;
+
+  /* Shape & depth — proposed */
+  --lobby-radius-sm: 8px;
+  --lobby-radius-md: 12px;
+  --lobby-radius-lg: 20px;
+  --lobby-radius-xl: 28px;
+  --lobby-radius-pill: 999px;
+  --lobby-shadow-soft: 0 12px 32px -12px rgba(75, 46, 134, .35);
+  --lobby-glow-pink: 0 0 24px rgba(244, 95, 192, .55);
+  --lobby-space-unit: 4px;
+
+  /* Motion — proposed */
+  --lobby-ease-out: cubic-bezier(.22, 1, .36, 1);
+  --lobby-ease-bounce: cubic-bezier(.34, 1.56, .64, 1);
+  --lobby-dur-fast: 150ms;
+  --lobby-dur-base: 250ms;
+  --lobby-dur-slow: 500ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --lobby-dur-fast: 0ms; --lobby-dur-base: 0ms; --lobby-dur-slow: 0ms; }
+}
